@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- Este es el codigo organizado en el mismo documento-->
+<style>
+   h1
+    {
+      color: rgb(92, 181, 80);
+    }  
+</style>
+
+<head>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="CSS/estilosdark.css">
+    <link rel="stylesheet" href="CSS/Estilos2.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FUTLAB</title>
+</head>
+
+<body>
+      <section>
+        <div id="cajaLogo">
+            <center>
+           <img src="https://media.istockphoto.com/photos/soccer-players-vying-for-the-ball-picture-id1391525838?k=20&m=1391525838&s=612x612&w=0&h=mz8SgD6gpeueEGvpVFZ99RwxbS9re2sYeGn4BTqLmLo="id="fotologo" class="bordes">
+           </center>
+        </div>
+        <div id="textoLogo" class="anton-regular"> 
+            Futbol Luxury
+        </div>
+      </section>
+
+  <nav id="Menu">
+    <ul> 
+        <li><a href ="ventas.html">Equipos </a> </li>
+        <li><a href ="ventas.html">estadios </a> </li>
+        <li><a href ="ventas.html">jugadores </a> </li>
+        <li><a href ="ventas.html">ligas </a> </li>
+    </ul>
+  </nav> 
+
+  <!--El codigo CSS en el mismo documento no organizado-->  
+  <h1 style="color:white;">Bienvenidos a Futbol Luxury</h1>
+  <h2>Vive la pasión del fútbol</h2>
+  <p>Nos encargamos de llevarte al mejor deporte del mundo</p>
+
+  <ul>
+    <li>Real Madrid</li>
+    <li>Barcelona</li>
+    <li>Manchester City</li>
+  </ul>
+
+  <a href="https://www.fifa.com/">
+     <img src="tomas.webp" class="bordes">
+     <img src="thomas.webp"id="fotologo" class="bordes"> 
+     <img src="jesus.gif"id="fotoanimada"class="redondeada"> 
+  </a>
+
+  <iframe width="560" height="315" src="https://www.youtube.com/embed/mmeLCAP74KA?si=3bN6_CowDAcALJGD" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>"
+   <p>
+    El fútbol es el deporte más popular del mundo, lleno de pasión, goles y grandes jugadores.
+  </p>
+
+  <audio src="gol.mp3"controls></audio>
+
+<p>
+    Millones de personas siguen las ligas y torneos más importantes como la Champions League y el Mundial.
+</p>
+
+<table border="4">
+    <caption>Mejores Equipos</caption>
+    <thead>
+        <tr>
+            <th>Ciudad</th>
+            <th>Equipo</th>
+            <th>Títulos</th>
+            <th>Imagen</th>
+        </tr>
+    </thead>
+
+<tbody>
+    <tr>
+        <td rowspan="2">Madrid</td>
+        <td>Real Madrid</td>
+        <td>14 Champions</td>
+        <td><img src="Real Madrid.webp" width="120" height="90"></td>
+    </tr>
+    <tr>
+        <td>Atlético Madrid</td>
+        <td>0 Champions</td>
+        <td><img src="atletico-gol-copa.jpg" width="120" height="90"></td>
+    </tr>
+
+     <tr>
+        <td rowspan="2">Barcelona</td>
+        <td>FC Barcelona</td>
+        <td>5 Champions</td>
+        <td><img src="OIP.webp" width="120" height="90"></td>
+    </tr>
+    <tr>
+        <td>Espanyol</td>
+        <td>0 Champions</td>
+        <td><img src="espayol.png" width="120" height="90"></td>
+    </tr>
+</tbody>
+</table>
+
+<section>
+   <form action="" method="">
+    <h2>Mejores Equipos</h2>
+
+    <label for="Equipo">Equipo</label>
+    <input type="text" name="Equipo_Futbol" id="Equipo_Futbol">
+
+     <br>
+
+     <label for="Mejor_Equipo">Mejor Equipo</label>
+     <label>Real Madrid</label><input type="radio" name="Equipo">
+     <label>Barcelona</label><input type="radio" name="Equipo"> 
+     <label>Manchester City</label><input type="radio" name="Equipo">
+     <label>Liverpool</label><input type="radio" name="Equipo">
+
+     <br>
+
+     <label for="Goles">Goles anotados</label>
+     10 <input type="checkbox">
+     25 <input type="checkbox">
+     50 <input type="checkbox">
+     100 <input type="checkbox">
+
+     <br>
+
+     <label for="Mejor_Jugador">Mejor Jugador</label>
+     <input type="text" name="Mejor_Jugador">
+     
+     <br>
+
+     <label for="Mejor_Estadio">Mejor Estadio</label>
+     <input type="text" name="Mejor_Estadio">
+
+     <br>
+
+     <label for="Correo">Correo Electronico</label>
+     <input type="email" name="Correo_Usuario">
+
+     <br>
+
+     <label>Copa ganadas</label>
+     <select name="Copas">
+     <option>--SELECT--</option>
+     <option>1</option>
+     <option>5</option>
+     <option>10</option>
+     <option>15</option>
+     </select>
+
+      <br>
+
+      <label>Foto:</label>
+      <input type="file" name="fotoEquipo">
+
+      <br>
+
+      <label>Contraseña</label>  
+      <input type="password" name="contrasena" required>  
+
+      <br>
+
+      <input type="submit" value="Guardar Informacion"> 
+   </form>
+</section>
+
+</body>
+</html>
+
+
+    
